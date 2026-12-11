@@ -1,0 +1,22 @@
+Capstone Video 3
+Transcript generated from the recording using on-device speech recognition.
+
+[00:00] Colin Spensley and this is video three for my capstone project I used OpenAI Codex help The app and document the analysis and produce an AI studio to review Microsoft disclosures Analysis and final decisions are mine and this project is for educational purposes and it's not investment I'm here to ask you guys to keep our portal Due to the AI
+
+[00:25] Risk that comes along with increasing it to 9% now as you know our optimal portfolio that we discovered last time is this year with a 7.83% estimated return and it passes all of our mandates that we had decided on now when we go to the AI risk like we explained earlier, we are now looking at what if our DCF value in our
+
+[00:50] Outlook on Microsoft with that declining growth is actually true and if it is true, what happens if it's all of AI in and we use the big four has just a summary of that now so the changes at the 9% target are huge like we went over the exposure in these companies is almost 15% in that 9% portfolio and the impact is -6.90%
+
+[01:15] And down for the mandate check, we can see that. Yes we are getting 9% on that base estimated return portfolio but now our return is all the way down to 2% if the bearish case does happen now in comparison to the 6% return floor with the 7.3% base estimate return we still get around 5% with barely any volatility change.
+
+[01:40] This is obviously a huge change in a four retirement someone would not want something like this, especially if they're an older person closer retirement and starting to down their equities if AI pops, we don't want this to happen when they're 50-50 five now I would reconsider the 9% portfolio if updated earnings evaluation evidence reduce its model loss enough that that extra one point
+
+[02:05] Seven percentage points of estimate estimated annual return was worth the additional side in my current test that extra downside is about $278 per 10,000 which is an extreme amount of money when it compounds now I didn't want to check this for myself as I mentioned earlier I ran a new DCF with a sustained growth rate of 17.8% for these years which
+
+[02:30] More than my 15 1310 and so on now this is if AI sustain Growth and also continues sustain that capital expenditure that it does have The DCF it does produce is $323 which still This does not provide returns that would This is basically showing us
+
+[02:55] If our DCF is undervalued, which it could be from our barge outlook, if we still have a consistent growth outlook, it is still going to be extremely undervalued compared to the market so in a retirement sense there's almost no reason to change the sniper cent. Return target because we're gonna have so much more exposure under these mandates for these big companies.
+
+[03:20] And odds of the AI but popping although maybe low maybe high we aren't entirely sure but for a retiree this is not the type of risk that we want to take on at our firm so I ask you guys that we keep this portfolio at the 6% return target and we can continue using this app to analyze possible scenarios as AI begins to
+
+[03:45] Irish in the economy and we can have new earnings reports and news to look at to keep evaluating our DCF value using our generative AI and from there we will be able to possibly revisit the idea of going to that 9% target if our Outlook is not so bearish and more bullish. Thank you.

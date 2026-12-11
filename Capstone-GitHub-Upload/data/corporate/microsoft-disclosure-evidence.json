@@ -1,0 +1,139 @@
+{
+  "currency": "USD",
+  "financial_amount_unit": "millions",
+  "documents": [
+    {
+      "id": "msft-fy26-q1-10q",
+      "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/msft-20250930.htm",
+      "available_date": "2025-10-29",
+      "period_end": "2025-09-30",
+      "reported_amounts": {
+        "company_year_over_year_revenue_growth_rounded": 0.18,
+        "azure_and_other_cloud_services_year_over_year_revenue_growth": 0.4
+      },
+      "amount_locators": "Part I Item 2, Results of Operations",
+      "passages": [
+        {
+          "locator": "Part I Item 2, Results of Operations",
+          "quote": "Revenue increased $12.1 billion or 18% with growth across each of our segments.",
+          "testable_driver": "revenue_growth",
+          "context": "Consolidated quarterly year-over-year growth. This period precedes the FY2026 annual model inputs."
+        },
+        {
+          "locator": "Part I, Item 2, first-quarter highlights, p. 29",
+          "quote": "Azure and other cloud services revenue increased 40%.",
+          "testable_driver": "revenue_growth",
+          "context": "This is quarterly growth for Azure and other cloud services. Consolidated quarterly revenue grew 18%; a full-year consolidated projection requires a separate assumption."
+        }
+      ]
+    },
+    {
+      "id": "msft-fy26-10k",
+      "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "available_date": "2026-07-29",
+      "period_end": "2026-06-30",
+      "reported_amounts": {
+        "revenue": 331839,
+        "cash_operating_cash_flow": 182935,
+        "cash_paid_for_property_and_equipment": 115948,
+        "finance_lease_right_of_use_assets_added": 24608
+      },
+      "amount_locators": "Part II Item 8, Income Statements, Cash Flows Statements and Note 13 Leases, supplemental cash flow information.",
+      "passages": [
+        {
+          "locator": "Part II Item 7, FY2026 Results of Operations, Microsoft Cloud gross margin",
+          "quote": "driven by continued investments in AI infrastructure and growing AI product usage",
+          "testable_driver": "gross_margin",
+          "context": "This passage describes Microsoft Cloud gross margin falling to 66%. Cloud margin differs from consolidated gross margin; applying it to the consolidated forecast requires a separate judgment."
+        }
+      ]
+    },
+    {
+      "id": "msft-fy26-q4-call",
+      "source": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+      "available_date": "2026-07-29",
+      "period_end": "2026-06-30",
+      "reported_amounts": {
+        "quarterly_capital_expenditures_as_reported_on_call": 41000,
+        "quarterly_cash_paid_for_property_and_equipment_rounded": 35800,
+        "quarterly_finance_leases_rounded": 5600
+      },
+      "amount_locators": "Amy Hood, fiscal fourth-quarter results, capital expenditure discussion. Management's highlighted amounts are rounded.",
+      "passages": [
+        {
+          "locator": "Satya Nadella, prepared remarks, Microsoft 365 Copilot",
+          "quote": "over 30 million paid Microsoft 365 Copilot seats",
+          "testable_driver": "revenue_growth",
+          "context": "Paid adoption is a possible monetization indicator. The seat count by itself does not establish net incremental cash flow."
+        },
+        {
+          "locator": "Amy Hood, FY2027 Q1 outlook, capital expenditures",
+          "quote": "including the lease reclassification impact from the useful life update",
+          "testable_driver": "investment_definition",
+          "context": "The capex outlook includes a lease classification effect. A filing-to-scenario output that equates this metric to cash capex requires correction."
+        }
+      ]
+    },
+    {
+      "id": "msft-fy27-q1-10q",
+      "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "available_date": "2026-10-28",
+      "period_end": "2026-09-30",
+      "reported_amounts": {
+        "quarterly_cash_paid_for_property_and_equipment": 39367,
+        "quarterly_finance_lease_right_of_use_assets_added": 5192,
+        "microsoft_cloud_gross_margin": 0.66,
+        "company_year_over_year_revenue_growth_rounded": 0.19
+      },
+      "amount_locators": "Part I Item 1, Cash Flows Statements and Note 12 Leases, and Part I Item 2, Results of Operations.",
+      "passages": [
+        {
+          "locator": "Part I Item 2, Results of Operations, gross margin",
+          "quote": "product-level margin improvements, primarily in Azure",
+          "testable_driver": "gross_margin",
+          "context": "Microsoft Cloud gross margin still fell to 66% as Azure took a greater share of sales. The product-level improvement and the overall Cloud margin change are different measures. Cloud margin is also distinct from total company margin."
+        },
+        {
+          "locator": "Part I Item 2, Results of Operations, revenue",
+          "quote": "Agents and Infra revenue increased driven by Azure",
+          "testable_driver": "revenue_growth",
+          "context": "Consolidated revenue increased 19% year over year. This filing identifies Azure as a driver of segment revenue growth and does not isolate incremental AI returns on invested capital."
+        }
+      ]
+    },
+    {
+      "id": "msft-fy27-q1-call",
+      "source": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "available_date": "2026-10-28",
+      "period_end": "2026-09-30",
+      "reported_amounts": {
+        "q2_total_company_revenue_growth_guidance_low": 0.18,
+        "q2_total_company_revenue_growth_guidance_high": 0.19,
+        "q2_azure_growth_constant_currency_guidance_low": 0.49,
+        "q2_azure_growth_constant_currency_guidance_high": 0.5,
+        "q2_microsoft_cloud_gross_margin_guidance_approximate": 0.65
+      },
+      "amount_locators": "Amy Hood, fiscal 2027 second-quarter outlook. Total growth is year over year in US dollars. Azure is in constant currency.",
+      "passages": [
+        {
+          "locator": "Amy Hood, outlook for total company revenue",
+          "quote": "revenue should be between $96 and $97.1 billion or growth of 18 to 19%",
+          "testable_driver": "revenue_growth",
+          "context": "This is consolidated revenue guidance for the December 2026 quarter."
+        },
+        {
+          "locator": "Amy Hood, Azure outlook",
+          "quote": "49 to 50% in constant currency",
+          "testable_driver": "revenue_growth",
+          "context": "This range applies to Azure for one quarter. A consolidated annual growth change requires a separate mix and timing assumption."
+        },
+        {
+          "locator": "Amy Hood, Microsoft Cloud margin outlook",
+          "quote": "Microsoft Cloud gross margin percentage should be roughly 65%",
+          "testable_driver": "gross_margin",
+          "context": "This is Cloud gross margin for one quarter. Azure mix is expected to outweigh improvements in product-level margin."
+        }
+      ]
+    }
+  ]
+}

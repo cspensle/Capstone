@@ -1,0 +1,68 @@
+{
+  "VOO": {
+    "archive": "raw/VOO.xml.gz",
+    "xml_sha256": "db02ed5406768fda64b7b5d4b00093ff13e088a9b0a45d6e8b691e5d16e53f28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000657/primary_doc.xml",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000657/0000036405-26-000657-index.htm",
+    "accession": "0000036405-26-000657",
+    "available_at_utc": "2026-11-27T19:14:54Z",
+    "series_id": "S000002839",
+    "downloaded_on_utc": "2026-12-09",
+    "availability_metadata_url": "https://data.sec.gov/submissions/CIK0000036405.json"
+  },
+  "VB": {
+    "archive": "raw/VB.xml.gz",
+    "xml_sha256": "39e607ed23db96e7b88497dc29065edb256aa8f3cbe62a1e90d44d58535d8af2",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000662/primary_doc.xml",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000662/0000036405-26-000662-index.htm",
+    "accession": "0000036405-26-000662",
+    "available_at_utc": "2026-11-27T19:15:52Z",
+    "series_id": "S000002845",
+    "downloaded_on_utc": "2026-12-09",
+    "availability_metadata_url": "https://data.sec.gov/submissions/CIK0000036405.json"
+  },
+  "VO": {
+    "archive": "raw/VO.xml.gz",
+    "xml_sha256": "d0fb8699c20d1b799d44ac9008ff47fb15ef9a0de55ac9bad1b01da30e54ed26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000658/primary_doc.xml",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000658/0000036405-26-000658-index.htm",
+    "accession": "0000036405-26-000658",
+    "available_at_utc": "2026-11-27T19:14:58Z",
+    "series_id": "S000002844",
+    "downloaded_on_utc": "2026-12-09",
+    "availability_metadata_url": "https://data.sec.gov/submissions/CIK0000036405.json"
+  },
+  "BND": {
+    "archive": "raw/BND.xml.gz",
+    "xml_sha256": "a049e5d6ef019699d77009edbe997b70f134edab32f5031a7657eaf37de10fd4",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000385/primary_doc.xml",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000385/0000794105-26-000385-index.htm",
+    "accession": "0000794105-26-000385",
+    "available_at_utc": "2026-11-27T19:15:10Z",
+    "series_id": "S000002564",
+    "downloaded_on_utc": "2026-12-09",
+    "availability_metadata_url": "https://data.sec.gov/submissions/CIK0000794105.json"
+  },
+  "VGT": {
+    "archive": "raw/VGT.xml.gz",
+    "xml_sha256": "7ed9ae2479a5b9fa9cee4a15cf94286a3ebfe5a404021e56474adf203019fd14",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826001199/primary_doc.xml",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826001199/0000052848-26-001199-index.htm",
+    "accession": "0000052848-26-001199",
+    "available_at_utc": "2026-10-29T19:25:08Z",
+    "series_id": "S000004452",
+    "downloaded_on_utc": "2026-12-09",
+    "availability_metadata_url": "https://data.sec.gov/submissions/CIK0000052848.json"
+  },
+  "VXUS": {
+    "archive": "raw/VXUS.xml.gz",
+    "xml_sha256": "490b21a1c12e342f25b33b95aa9e3fe55c2e0b964cd294dd51f5131e0f181550",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/736054/000073605426000275/primary_doc.xml",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/736054/000073605426000275/0000736054-26-000275-index.htm",
+    "accession": "0000736054-26-000275",
+    "available_at_utc": "2026-09-28T20:27:28Z",
+    "series_id": "S000002932",
+    "downloaded_on_utc": "2026-12-09",
+    "availability_metadata_url": "https://data.sec.gov/submissions/CIK0000736054.json"
+  }
+}

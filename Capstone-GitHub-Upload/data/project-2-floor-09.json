@@ -1,0 +1,124 @@
+{
+  "executed_at_utc": "2026-11-24T02:45:42.561691+00:00",
+  "prediction_commit": "36f3a2b",
+  "changed_input": {
+    "minimum_estimated_annual_return": {
+      "from": 0.06,
+      "to": 0.09
+    }
+  },
+  "market_data": {
+    "window": [
+      "2021-10-31",
+      "2026-10-31"
+    ],
+    "sha256": "492b54123df44302ab8239bc91e62403a2d4ae4db5b3c9111cd896b9975f2f85"
+  },
+  "mandate": {
+    "minimum_return": 0.09,
+    "maximum_volatility": 0.2,
+    "maximum_bnd": 0.2,
+    "minimum_vb": 0.1,
+    "minimum_vo": 0.1
+  },
+  "result": {
+    "status": "optimal",
+    "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+    "weights": {
+      "VOO": 0.5540520966809849,
+      "BND": 0.2,
+      "VGT": 0.0,
+      "VB": 0.1,
+      "VO": 0.10000000000000003,
+      "VXUS": 0.04594790331901516
+    },
+    "expected_return": 0.09,
+    "volatility": 0.13307737069122574,
+    "variance_lower_bound": 0.0177095865900899,
+    "optimality_gap": 6.938893903907228e-18,
+    "fingerprint": "832fe212238319b652d580317aff93d982f25cc8f11ccb0c8ac0f334c1442be1"
+  },
+  "comparison": [
+    {
+      "portfolio": "Minimum risk",
+      "weights": {
+        "VOO": 0.5540520966809849,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.10000000000000003,
+        "VXUS": 0.04594790331901516
+      },
+      "estimated_annual_return": 0.09,
+      "annualized_volatility": 0.13307737069122574,
+      "rules": {
+        "Eligible holdings": true,
+        "Long-only": true,
+        "Fully invested": true,
+        "BND \u2264 20%": true,
+        "VB \u2265 10%": true,
+        "VO \u2265 10%": true,
+        "Return \u2265 9%": true,
+        "Volatility \u2264 20%": true
+      }
+    },
+    {
+      "portfolio": "Equal weight",
+      "weights": {
+        "VOO": 0.16666666666666666,
+        "BND": 0.16666666666666666,
+        "VGT": 0.16666666666666666,
+        "VB": 0.16666666666666666,
+        "VO": 0.16666666666666666,
+        "VXUS": 0.16666666666666666
+      },
+      "estimated_annual_return": 0.09395571152280224,
+      "annualized_volatility": 0.14444066513200376,
+      "rules": {
+        "Eligible holdings": true,
+        "Long-only": true,
+        "Fully invested": true,
+        "BND \u2264 20%": true,
+        "VB \u2265 10%": true,
+        "VO \u2265 10%": true,
+        "Return \u2265 9%": true,
+        "Volatility \u2264 20%": true
+      }
+    },
+    {
+      "portfolio": "80/20 benchmark",
+      "weights": {
+        "VOO": 0.8,
+        "BND": 0.2,
+        "VGT": 0,
+        "VB": 0,
+        "VO": 0,
+        "VXUS": 0
+      },
+      "estimated_annual_return": 0.10084394351779265,
+      "annualized_volatility": 0.1321606602160108,
+      "rules": {
+        "Eligible holdings": true,
+        "Long-only": true,
+        "Fully invested": true,
+        "BND \u2264 20%": true,
+        "VB \u2265 10%": false,
+        "VO \u2265 10%": false,
+        "Return \u2265 9%": true,
+        "Volatility \u2264 20%": true
+      }
+    }
+  ],
+  "comparison_to_original": {
+    "weights": {
+      "VOO": 0.32018277629374026,
+      "BND": 0.0,
+      "VGT": 0.0,
+      "VB": 0.0,
+      "VO": 0.0,
+      "VXUS": -0.32018277629374003
+    },
+    "expected_return_change": 0.011727101098378198,
+    "volatility_change": 0.00367619633561983
+  }
+}

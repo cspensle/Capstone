@@ -1,0 +1,24 @@
+{
+  "source": "../../Project 1 Microsoft/workbench.py",
+  "source_function": "case_table",
+  "wacc": 0.10202614040715664,
+  "terminal_growth": 0.03,
+  "scenarios": {
+    "base": {
+      "revenue_growth_shift": 0.0,
+      "gross_margin_shift": 0.0,
+      "annual_cash_capex_shift_usd_millions": 0.0,
+      "fy2031_fcff_usd_millions": 165095.4620315326,
+      "fcff_dcf_value_per_diluted_share_usd": 238.1731739755995
+    },
+    "downside": {
+      "revenue_growth_shift": -0.02,
+      "gross_margin_shift": -0.005,
+      "annual_cash_capex_shift_usd_millions": 20000.0,
+      "fy2031_fcff_usd_millions": 133400.02669984163,
+      "fcff_dcf_value_per_diluted_share_usd": 187.7535124496339
+    }
+  },
+  "relative_dcf_value_change": -0.21169328469851534,
+  "interpretation": "Illustrative price stress if the stock reprices in proportion to the modeled valuation change. The change in DCF value does not forecast the stock's one-year return."
+}

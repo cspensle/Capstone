@@ -1,0 +1,32 @@
+Capstone Video 2
+Transcript generated from the recording using on-device speech recognition.
+
+[00:00] This video too for my capstone project I used OpenAI Codex to help build the app and document And Purdue studio to review Microsoft disclosures the analysis and Decisions are mine and this project is for educational purpose, and not investment advice now This is my Project 2 Portfolio Studio and this Build on my into my capstone project so I can adjust
+
+[00:25] Waits on the sidebar here as we previously discussed In product, two and the 6% target Is a minimum return requirement that I do use in my mending No, if we do the minimum risk allocation If proposes a 7.83% return rate which
+
+[00:50] Passes all of my minimum mandates now We wanted to connect projects one and two that was the entire goal of this project And the capsule measures how a change in Microsoft evaluation could affect my portfolio Through the stocks held inside ETF and I also expand this to AI tech Giants in general So if we go to the AI Risk section, it shows Microsoft closing prices we said
+
+[01:15] The DCF value in the generative AI of the ability to review Disclosure sources and produce a new DCF evaluation with human review Accept it or not in that gap between the price evaluation is the Stress now this is a scenario for testing exposures And I had two stress tests to do so so first
+
+[01:40] Falls to the DCF value. This is my bearish Outlook on the market so this is a declining growth rate but still a lot of spending from Microsoft so it's a bear outlook on AI and that was my first project curiosity was to just see the evaluation gap of how inflated this bubble maybe so this is the exposure value here and the second I.
+
+[02:05] Send it to Microsoft alphabet NVIDIA in Apple and a four company exposure so that's all All AI seems to be bearish in my DCF calculations Everything else flat I know there is a lot of different things. I could change this that happened. There'll be a lot of investor panic there be repricing rebalancing all sorts of things For the sake of this project, we're gonna keep all of that study now
+
+[02:30] Each test shows how much the portfolio could lose from those specific price changes so the four companies represents 6.32% of my 6% target portfolio, which is not that much but when it gets that 9% return it's almost 15% obviously these are high tech stocks. They're high risk high return so that's in order to get to that 9% return and I'll still following all my mandates.
+
+[02:55] You're gonna have 15% of your portfolio in these four companies which is quite a lot so holding ETF still gives me exposure to individual companies. Obviously direct indexing is another way that you could do this. I would love to explore that in a further capstone project now so raising the return target substantially does increase.com that concentration like I said as we can see down here visually
+
+[03:20] The mandate check each portfolio does mean it's return and volatility requirements before stress but the effective adding the assumed loss to its estimated annual return is pretty big now you go from a 7.83% return down to a 5% return if you have a 5% return from just being the SMP for retirement portfolio
+
+[03:45] Probably not gonna care whatsoever at all definitely with the slow analyze Now for the 9%, however, it still passes the allocation mandates You get all the way down to 2% which seems like you're holding a little bit more risk for In return Which is pretty dramatic and this illustrates a
+
+[04:10] So recovery, contributions and market reactions would also matter of a retirement horizon To keep those help stagnant No, I did do a five year experiment on this so I was Generally, curious if I repriced my DCF to have Have a run 18% growth rate for all five years from Microsoft
+
+[04:35] So the DCF I did increase from $238 that we have Up here to $323 now you can find all this Math in my submissions, but I'll just go over it briefly so using the experiments $476.88 reference close to that the four company losses became two 03% and a 6% portfolio and 4.8
+
+[05:00] Percent for the 9% portfolio so the live app may show different losses because it's reference It is close update No, there are checks and saved evidence when it comes to this app so the app Response when it's quote cannot be verified and also withhold portfolio results when required ETF Things are the download records the source prompt AI
+
+[05:25] And approve change and results every single time you do change this DCF value within Evaluation review and read me independency file. Explain how someone else can run. Together now this app lets me following an assumption for a company evaluation There is effect on my ETF portfolio and then I can judge whether or not that affect is large and large enough to change Allocation obviously this holds a lot of things constant but it's just a curiosity
+
+[05:50] Is this AI bubble and does pop or it does stay at the prices that we think it's going to be what actually would happen to a retirees portfolio in this specific sense?

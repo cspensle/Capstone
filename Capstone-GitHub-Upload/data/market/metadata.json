@@ -1,0 +1,98 @@
+{
+  "provider": "Yahoo Finance",
+  "decision_as_of": "2026-11-23",
+  "currency": "USD",
+  "tickers": [
+    "VOO",
+    "BND",
+    "VGT",
+    "VB",
+    "VO",
+    "VXUS"
+  ],
+  "price_rows": 61,
+  "return_rows": 60,
+  "price_start": "2021-10-31",
+  "price_end": "2026-10-31",
+  "adjustment": "Provider adjusted close: splits and dividend distributions. Returns use adjusted-price ratios; no dividend is added again.",
+  "adjustment_source": "https://help.yahoo.com/kb/SLN28256.html",
+  "sampling": "Last observed trading-day adjusted close per completed calendar month; calendar month-end labels. No imputation.",
+  "annualization": "12 * monthly arithmetic mean; 12 * sample covariance (ddof=1).",
+  "vintage_limit": "Current downloaded vintage, not an archived point-in-time price vintage. No historical live-decision or walk-forward claim.",
+  "costs": "Before investor trading costs and personal taxes. Fund expenses are embedded in observed fund prices; no extra expense deduction.",
+  "sources": [
+    {
+      "ticker": "VOO",
+      "history_url": "https://finance.yahoo.com/quote/VOO/history/",
+      "raw_file": "raw/VOO.json",
+      "downloaded_at_utc": "2026-11-23T21:48:44.623394+00:00",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "sha256": "d825ca1143a99f4edf5f414647944f74ef63172c3073f9327dbf0ff00d85ef22",
+      "daily_rows_in_window": 1276,
+      "monthly_prices": 61,
+      "first_trading_date": "2021-10-29",
+      "last_trading_date": "2026-10-30"
+    },
+    {
+      "ticker": "BND",
+      "history_url": "https://finance.yahoo.com/quote/BND/history/",
+      "raw_file": "raw/BND.json",
+      "downloaded_at_utc": "2026-11-23T21:48:45.100228+00:00",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BND?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "sha256": "3722dd5d80ca3c00ec1afc0764b4e5d150c2a070863baaee45824304e0703fa2",
+      "daily_rows_in_window": 1276,
+      "monthly_prices": 61,
+      "first_trading_date": "2021-10-29",
+      "last_trading_date": "2026-10-30"
+    },
+    {
+      "ticker": "VGT",
+      "history_url": "https://finance.yahoo.com/quote/VGT/history/",
+      "raw_file": "raw/VGT.json",
+      "downloaded_at_utc": "2026-11-23T21:48:45.607064+00:00",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VGT?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "sha256": "efa3747f757792213ad7acb8afc02f5c7e18d1049aeaf7f7a4f4a140fe2685b2",
+      "daily_rows_in_window": 1276,
+      "monthly_prices": 61,
+      "first_trading_date": "2021-10-29",
+      "last_trading_date": "2026-10-30"
+    },
+    {
+      "ticker": "VB",
+      "history_url": "https://finance.yahoo.com/quote/VB/history/",
+      "raw_file": "raw/VB.json",
+      "downloaded_at_utc": "2026-11-23T21:48:46.118775+00:00",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VB?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "sha256": "f51002f15b33c4dea20c635fa8885ff9857484a7ef5eb7889776a28124815fc1",
+      "daily_rows_in_window": 1276,
+      "monthly_prices": 61,
+      "first_trading_date": "2021-10-29",
+      "last_trading_date": "2026-10-30"
+    },
+    {
+      "ticker": "VO",
+      "history_url": "https://finance.yahoo.com/quote/VO/history/",
+      "raw_file": "raw/VO.json",
+      "downloaded_at_utc": "2026-11-23T21:48:46.705699+00:00",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VO?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "sha256": "809993d3a56a004f86d6fa13ac0bbbe35ebd354410559a7b2b29cef39b8ad6cf",
+      "daily_rows_in_window": 1276,
+      "monthly_prices": 61,
+      "first_trading_date": "2021-10-29",
+      "last_trading_date": "2026-10-30"
+    },
+    {
+      "ticker": "VXUS",
+      "history_url": "https://finance.yahoo.com/quote/VXUS/history/",
+      "raw_file": "raw/VXUS.json",
+      "downloaded_at_utc": "2026-11-23T21:48:47.195540+00:00",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VXUS?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "sha256": "a6458ef21fc5899e62e8477360ff692d119a85762181840cf761aa185b90c525",
+      "daily_rows_in_window": 1276,
+      "monthly_prices": 61,
+      "first_trading_date": "2021-10-29",
+      "last_trading_date": "2026-10-30"
+    }
+  ],
+  "prices_sha256": "492b54123df44302ab8239bc91e62403a2d4ae4db5b3c9111cd896b9975f2f85"
+}

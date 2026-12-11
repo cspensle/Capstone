@@ -1,0 +1,635 @@
+{
+  "decision_date": "2026-11-23",
+  "prices_sha256": "492b54123df44302ab8239bc91e62403a2d4ae4db5b3c9111cd896b9975f2f85",
+  "full_estimate_window": [
+    "2021-11-30",
+    "2026-10-31"
+  ],
+  "standing_mandate": {
+    "minimum_return": 0.06,
+    "maximum_volatility": 0.2,
+    "maximum_bnd": 0.2,
+    "minimum_vb": 0.1,
+    "minimum_vo": 0.1,
+    "maximum_voo": 1.0
+  },
+  "experimental_limits": {
+    "minimum_return": 0.09,
+    "maximum_volatility": 0.2,
+    "maximum_bnd": 0.2,
+    "minimum_vb": 0.1,
+    "minimum_vo": 0.1,
+    "maximum_voo": 1.0
+  },
+  "one_way_cost_bps": 10.0,
+  "assumed_annual_one_way_turnover": 0.25,
+  "annual_cost_drag": 0.00025,
+  "parallel_annual_return_haircut": 0.02,
+  "stress_reoptimization_voo_cap": 0.4,
+  "microsoft_dcf_relative_shock": -0.21169328469851534,
+  "illustrative_microsoft_loss_budget": 0.005,
+  "portfolios": {
+    "band_low_voo": {
+      "weights": {
+        "VOO": 0.22,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.1,
+        "VXUS": 0.38
+      },
+      "base": {
+        "annual_arithmetic_return": 0.07776491741607869,
+        "annualized_volatility": 0.12940816998807084,
+        "standing_6_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 6%": true,
+          "Volatility \u2264 20%": true
+        },
+        "experimental_9_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 9%": false,
+          "Volatility \u2264 20%": true
+        }
+      },
+      "parallel_return_haircut_capacity_after_cost": {
+        "standing_6_percent": 0.01751491741607869,
+        "experimental_9_percent": -0.012485082583921309
+      },
+      "microsoft_equity_exposure": 0.01276,
+      "microsoft_scenario_loss": 0.002701206312753056,
+      "illustrative_microsoft_loss_budget_pass": true
+    },
+    "standing_6_percent_optimum": {
+      "weights": {
+        "VOO": 0.23386932038724462,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.10000000000000003,
+        "VXUS": 0.3661306796127552
+      },
+      "base": {
+        "annual_arithmetic_return": 0.0782728989016218,
+        "annualized_volatility": 0.1294011743556059,
+        "standing_6_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 6%": true,
+          "Volatility \u2264 20%": true
+        },
+        "experimental_9_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 9%": false,
+          "Volatility \u2264 20%": true
+        }
+      },
+      "parallel_return_haircut_capacity_after_cost": {
+        "standing_6_percent": 0.0180228989016218,
+        "experimental_9_percent": -0.011977101098378198
+      },
+      "microsoft_equity_exposure": 0.013564420582460188,
+      "microsoft_scenario_loss": 0.002871496748133146,
+      "illustrative_microsoft_loss_budget_pass": true
+    },
+    "band_high_voo": {
+      "weights": {
+        "VOO": 0.25,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.1,
+        "VXUS": 0.35
+      },
+      "base": {
+        "annual_arithmetic_return": 0.07886370554273478,
+        "annualized_volatility": 0.1294106371153561,
+        "standing_6_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 6%": true,
+          "Volatility \u2264 20%": true
+        },
+        "experimental_9_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 9%": false,
+          "Volatility \u2264 20%": true
+        }
+      },
+      "parallel_return_haircut_capacity_after_cost": {
+        "standing_6_percent": 0.018613705542734782,
+        "experimental_9_percent": -0.011386294457265217
+      },
+      "microsoft_equity_exposure": 0.0145,
+      "microsoft_scenario_loss": 0.0030695526281284725,
+      "illustrative_microsoft_loss_budget_pass": true
+    },
+    "experimental_9_percent_optimum": {
+      "weights": {
+        "VOO": 0.5540520966809849,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.10000000000000003,
+        "VXUS": 0.04594790331901516
+      },
+      "base": {
+        "annual_arithmetic_return": 0.09,
+        "annualized_volatility": 0.13307737069122574,
+        "standing_6_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 6%": true,
+          "Volatility \u2264 20%": true
+        },
+        "experimental_9_percent_rules": {
+          "Eligible holdings": true,
+          "Long-only": true,
+          "Fully invested": true,
+          "BND \u2264 20%": true,
+          "VB \u2265 10%": true,
+          "VO \u2265 10%": true,
+          "VOO \u2264 100%": true,
+          "Return \u2265 9%": true,
+          "Volatility \u2264 20%": true
+        }
+      },
+      "parallel_return_haircut_capacity_after_cost": {
+        "standing_6_percent": 0.02975,
+        "experimental_9_percent": -0.0002500000000000002
+      },
+      "microsoft_equity_exposure": 0.03213502160749712,
+      "microsoft_scenario_loss": 0.0068027682779488305,
+      "illustrative_microsoft_loss_budget_pass": false
+    }
+  },
+  "combined_stress": {
+    "60": {
+      "window": [
+        "2021-11-30",
+        "2026-10-31"
+      ],
+      "unchanged_allocations": {
+        "band_low_voo": {
+          "annual_arithmetic_return": 0.057514917416078684,
+          "annualized_volatility": 0.12940816998807084,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": false,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": false,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": true
+        },
+        "standing_6_percent_optimum": {
+          "annual_arithmetic_return": 0.0580228989016218,
+          "annualized_volatility": 0.1294011743556059,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": false,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": false,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": true
+        },
+        "band_high_voo": {
+          "annual_arithmetic_return": 0.05861370554273478,
+          "annualized_volatility": 0.1294106371153561,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": false,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": false,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": true
+        },
+        "experimental_9_percent_optimum": {
+          "annual_arithmetic_return": 0.06975,
+          "annualized_volatility": 0.13307737069122574,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": false,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": false
+        }
+      },
+      "reruns_with_40_percent_voo_cap": {
+        "standing_6_percent": {
+          "status": "optimal",
+          "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+          "weights": {
+            "VOO": 0.28784972981508583,
+            "BND": 0.2,
+            "VGT": 0.0,
+            "VB": 0.10000000000000003,
+            "VO": 0.1,
+            "VXUS": 0.3121502701849141
+          },
+          "expected_return": 0.06000000000000002,
+          "volatility": 0.12950710533440604,
+          "variance_lower_bound": 0.016772090332096937,
+          "optimality_gap": 6.938893903907228e-18,
+          "fingerprint": "1b9c83d078ac5975e460f19ced26898fb4975829813e3748e63f3d7add7fe8d2"
+        },
+        "experimental_9_percent": {
+          "status": "optimal",
+          "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+          "weights": {
+            "VOO": 0.4,
+            "BND": 0.13697531183226333,
+            "VGT": 0.20612197141431496,
+            "VB": 0.10000000000000017,
+            "VO": 0.1,
+            "VXUS": 0.056902716753421526
+          },
+          "expected_return": 0.09,
+          "volatility": 0.1508140934974134,
+          "variance_lower_bound": 0.02274489079744652,
+          "optimality_gap": 2.7755575615628914e-17,
+          "fingerprint": "aee94f61d2177f8f18dfbfe1185605e537c462060112469a61c4639da418a837"
+        }
+      }
+    },
+    "36": {
+      "window": [
+        "2023-11-30",
+        "2026-10-31"
+      ],
+      "unchanged_allocations": {
+        "band_low_voo": {
+          "annual_arithmetic_return": 0.1503331895619272,
+          "annualized_volatility": 0.09941197110814404,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": true,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": true
+        },
+        "standing_6_percent_optimum": {
+          "annual_arithmetic_return": 0.15069865105518004,
+          "annualized_volatility": 0.09940963340961037,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": true,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": true
+        },
+        "band_high_voo": {
+          "annual_arithmetic_return": 0.15112370016312937,
+          "annualized_volatility": 0.09942857052337062,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": true,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": true
+        },
+        "experimental_9_percent_optimum": {
+          "annual_arithmetic_return": 0.15913558035459843,
+          "annualized_volatility": 0.10403494407056459,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": true,
+            "Volatility \u2264 20%": true
+          },
+          "passes_experimental_40_percent_voo_cap": false
+        }
+      },
+      "reruns_with_40_percent_voo_cap": {
+        "standing_6_percent": {
+          "status": "optimal",
+          "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+          "weights": {
+            "VOO": 0.22881773656388352,
+            "BND": 0.19999999999999998,
+            "VGT": 0.0,
+            "VB": 0.10000000000000003,
+            "VO": 0.10000000000000003,
+            "VXUS": 0.37118226343611643
+          },
+          "expected_return": 0.15056554003633912,
+          "volatility": 0.09940849132541084,
+          "variance_lower_bound": 0.009882048147594281,
+          "optimality_gap": 0.0,
+          "fingerprint": "447d0afde998c69beda28df5d1793212072480109c00b93fe77ba07621191acc"
+        },
+        "experimental_9_percent": {
+          "status": "optimal",
+          "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+          "weights": {
+            "VOO": 0.22881773656388352,
+            "BND": 0.19999999999999998,
+            "VGT": 0.0,
+            "VB": 0.10000000000000003,
+            "VO": 0.10000000000000003,
+            "VXUS": 0.37118226343611643
+          },
+          "expected_return": 0.15056554003633912,
+          "volatility": 0.09940849132541084,
+          "variance_lower_bound": 0.009882048147594281,
+          "optimality_gap": 0.0,
+          "fingerprint": "460ef845caf5152d39cfab855a54394d1ca960a542bc8dd98288fe2f0a7b5104"
+        }
+      }
+    }
+  },
+  "chronological_holdout": {
+    "training_window": [
+      "2021-11-30",
+      "2024-10-31"
+    ],
+    "holdout_window": [
+      "2024-11-30",
+      "2026-10-31"
+    ],
+    "holdout_assumptions": "Weights selected using training observations only and rebalanced monthly at no cost. Uses the saved vendor vintage.",
+    "selections": [
+      {
+        "training_return_floor": 0.06,
+        "fit": {
+          "status": "optimal",
+          "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+          "weights": {
+            "VOO": 0.5145873423688967,
+            "BND": 0.19999999999999996,
+            "VGT": 0.0,
+            "VB": 0.10000000000000005,
+            "VO": 0.1,
+            "VXUS": 0.08541265763110331
+          },
+          "expected_return": 0.060000000000000005,
+          "volatility": 0.15071525902910637,
+          "variance_lower_bound": 0.022715089304210644,
+          "optimality_gap": 0.0,
+          "fingerprint": "adead11dc4dcf4735e12bbc3c587487c832280ad24b7d02541057e6bfd2166e9"
+        },
+        "holdout": {
+          "annual_arithmetic_return": 0.13138638304503986,
+          "annualized_volatility": 0.10012015011263568,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": true,
+            "Volatility \u2264 20%": true
+          },
+          "annualized_compound_return": 0.13424831204826204
+        }
+      },
+      {
+        "training_return_floor": 0.09,
+        "fit": {
+          "status": "optimal",
+          "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+          "weights": {
+            "VOO": 0.7973341589093123,
+            "BND": 0.0026658410906877875,
+            "VGT": 0.0,
+            "VB": 0.1,
+            "VO": 0.10000000000000005,
+            "VXUS": 0.0
+          },
+          "expected_return": 0.09000000000000007,
+          "volatility": 0.17463522655786448,
+          "variance_lower_bound": 0.03049746235491663,
+          "optimality_gap": 2.0816681711721685e-17,
+          "fingerprint": "c12105c3cc97b1d2727a403a9211549fc1e64fa9e4ff44b525b0923025fe014f"
+        },
+        "holdout": {
+          "annual_arithmetic_return": 0.15616137085564039,
+          "annualized_volatility": 0.12534849822731903,
+          "standing_6_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 6%": true,
+            "Volatility \u2264 20%": true
+          },
+          "experimental_9_percent_rules": {
+            "Eligible holdings": true,
+            "Long-only": true,
+            "Fully invested": true,
+            "BND \u2264 20%": true,
+            "VB \u2265 10%": true,
+            "VO \u2265 10%": true,
+            "VOO \u2264 100%": true,
+            "Return \u2265 9%": true,
+            "Volatility \u2264 20%": true
+          },
+          "annualized_compound_return": 0.1593387348625972
+        }
+      }
+    ]
+  },
+  "bond_cap_sensitivity_at_9_percent": {
+    "status": "optimal",
+    "message": "Minimum estimated volatility found within numerical tolerance; all mandate rules pass.",
+    "weights": {
+      "VOO": 0.5297646447570726,
+      "BND": 0.19,
+      "VGT": 0.0,
+      "VB": 0.1,
+      "VO": 0.1,
+      "VXUS": 0.08023535524292733
+    },
+    "expected_return": 0.09000000000000004,
+    "volatility": 0.1333929625820931,
+    "variance_lower_bound": 0.017793682466427686,
+    "optimality_gap": 0.0,
+    "fingerprint": "b54d1f028a982c3e2ae39d62ce27e58083a672a49a2d4520603b51b0624dc25a"
+  }
+}

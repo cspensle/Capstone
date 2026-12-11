@@ -1,0 +1,22 @@
+{
+  "purpose": "Illustration using the historical Project 1 DCF and a December price benchmark. The valuation inputs require an aligned review before the final capstone comparison.",
+  "microsoft_regular_session_close_usd": 476.88,
+  "price_date": "2026-12-08",
+  "price_source": "https://finance.yahoo.com/quote/MSFT/history/?d=1204",
+  "project_1_base_fcff_value_per_share_usd": 238.1731739755995,
+  "project_1_wacc_market_input_date": "2026-09-10",
+  "valuation_source": "data/corporate/project-1-base-inputs.json",
+  "holdings_source": "data/holdings/four-company-exposure.json",
+  "market_holds_shock": 0.0,
+  "reprice_to_dcf_shock": -0.5005595244598232,
+  "unchanged_allocation_return_impacts": {
+    "6%": {
+      "microsoft_only_return_impact": -0.006760288138391757,
+      "four_company_return_impact": -0.03165634558536722
+    },
+    "9%": {
+      "microsoft_only_return_impact": -0.016015575754192983,
+      "four_company_return_impact": -0.07499600467384412
+    }
+  }
+}

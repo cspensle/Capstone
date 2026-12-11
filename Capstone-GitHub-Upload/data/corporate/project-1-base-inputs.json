@@ -1,0 +1,130 @@
+{
+  "description": "Project 1 base inputs preserved for the capstone. Forecast assumptions and model values are analyst estimates. The FY2027 Q1 filing is supplementary scenario evidence and does not replace the FY2026 opening balance sheet.",
+  "units": "USD millions except per-share values and ratios",
+  "fiscal_year_ends": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "opening_balance_sheet_date": "2026-06-30",
+  "opening_balance_sheet": {
+    "revenue": 331839.0,
+    "cash": 20935.0,
+    "short_term_investments": 55908.0,
+    "receivables": 80876.0,
+    "inventory": 1397.0,
+    "ppe": 313076.0,
+    "other_assets": 286184.0,
+    "accounts_payable": 42416.0,
+    "debt": 40294.0,
+    "finance_lease_liability": 66594.0,
+    "other_liabilities": 166685.0,
+    "equity": 442387.0
+  },
+  "operating_assumptions": {
+    "revenue_growth": [
+      0.15,
+      0.13,
+      0.12,
+      0.11,
+      0.1
+    ],
+    "gross_margin": [
+      0.678,
+      0.679,
+      0.681,
+      0.683,
+      0.685
+    ],
+    "rd_percent_revenue": [
+      0.108,
+      0.107,
+      0.106,
+      0.105,
+      0.104
+    ],
+    "sga_percent_revenue": [
+      0.104,
+      0.102,
+      0.1,
+      0.098,
+      0.097
+    ],
+    "tax_rate": 0.194,
+    "depreciation_percent_opening_ppe": 0.1673,
+    "cash_capex": [
+      135000.0,
+      145000.0,
+      150000.0,
+      155000.0,
+      160000.0
+    ],
+    "finance_lease_additions": [
+      30000.0,
+      33000.0,
+      36000.0,
+      38000.0,
+      40000.0
+    ],
+    "finance_lease_principal_percent": 0.05,
+    "receivable_days": 88.95801879827266,
+    "inventory_days": 4.793511572376708,
+    "payable_days": 145.54157970932746,
+    "stock_comp_percent_revenue": 0.0373825861336371,
+    "dividends": [
+      28600.0,
+      30900.0,
+      33400.0,
+      36100.0,
+      39000.0
+    ],
+    "buybacks": [
+      22000.0,
+      22000.0,
+      22000.0,
+      22000.0,
+      22000.0
+    ],
+    "debt_repayment": [
+      4000.0,
+      4000.0,
+      4000.0,
+      4000.0,
+      4000.0
+    ],
+    "cost_of_equity": 0.1038,
+    "terminal_growth": 0.03,
+    "diluted_shares": 7453.0,
+    "minimum_cash": 10000.0
+  },
+  "wacc": 0.10202614040715664,
+  "wacc_market_input_date": "2026-09-10",
+  "terminal_growth": 0.03,
+  "enterprise_to_equity_inputs": {
+    "debt": 106888.0,
+    "non_operating_cash": 73043.0
+  },
+  "base_dcf": {
+    "fcff": [
+      39209.8665128709,
+      66598.86737795381,
+      99465.2328890826,
+      132917.99962760342,
+      165095.4620315326
+    ],
+    "pv_explicit": 356427.6079614432,
+    "terminal_value": 2360925.143721602,
+    "pv_terminal": 1452522.0576786997,
+    "enterprise_value": 1808949.665640143,
+    "equity_value": 1775104.665640143,
+    "value_per_share": 238.1731739755995,
+    "terminal_share": 0.8029643307762727
+  },
+  "source_model_files": {
+    "workbench.py": "f3e0ca3885e134547fe9edf65a1eed29025840f9153d49c233d6f0a7ce190a1a",
+    "proforma.py": "a99928d05f0e54e28e0ebaa547d9c38d8e98932de960465372cf540327933b0a",
+    "dcf.py": "6ce3d6ffdcca247df398bc3e5556193928db61fe604197bbd0754222cd136206"
+  }
+}

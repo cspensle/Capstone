@@ -1,0 +1,65 @@
+[
+  {
+    "document_id": "msft-fy26-q1-10q",
+    "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/msft-20250930.htm",
+    "verified_on": "2026-12-10",
+    "normalized_source_sha256": "b57ae9642795fc187373f0de61834d23a0f3abff2f4ea6a4c01370b21ce56556",
+    "quotes_verified": 2,
+    "reported_amounts_reviewed": {
+      "company_year_over_year_revenue_growth_rounded": 0.18,
+      "azure_and_other_cloud_services_year_over_year_revenue_growth": 0.4
+    }
+  },
+  {
+    "document_id": "msft-fy26-10k",
+    "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+    "verified_on": "2026-12-10",
+    "normalized_source_sha256": "02d996406467d07f26ecbb45a32787970af472354745a8144ea06953c3badf7b",
+    "quotes_verified": 1,
+    "reported_amounts_reviewed": {
+      "revenue": 331839,
+      "cash_operating_cash_flow": 182935,
+      "cash_paid_for_property_and_equipment": 115948,
+      "finance_lease_right_of_use_assets_added": 24608
+    }
+  },
+  {
+    "document_id": "msft-fy26-q4-call",
+    "source": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+    "verified_on": "2026-12-10",
+    "normalized_source_sha256": "2f87a9a5ebc9385f2ef1a5b321860e9405586f3443f4d4925e4ddfb041c9d1ac",
+    "quotes_verified": 2,
+    "reported_amounts_reviewed": {
+      "quarterly_capital_expenditures_as_reported_on_call": 41000,
+      "quarterly_cash_paid_for_property_and_equipment_rounded": 35800,
+      "quarterly_finance_leases_rounded": 5600
+    }
+  },
+  {
+    "document_id": "msft-fy27-q1-10q",
+    "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "verified_on": "2026-12-10",
+    "normalized_source_sha256": "552ddcc566749b82e1dc4538224f1725c5670d8b0158e9019107111f18c82101",
+    "quotes_verified": 2,
+    "reported_amounts_reviewed": {
+      "quarterly_cash_paid_for_property_and_equipment": 39367,
+      "quarterly_finance_lease_right_of_use_assets_added": 5192,
+      "microsoft_cloud_gross_margin": 0.66,
+      "company_year_over_year_revenue_growth_rounded": 0.19
+    }
+  },
+  {
+    "document_id": "msft-fy27-q1-call",
+    "source": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "verified_on": "2026-12-10",
+    "normalized_source_sha256": "7a7211e9caa8e1ba413c4eb53e8a3a72984b146d5471f1d83fcd8013a5efa2b5",
+    "quotes_verified": 3,
+    "reported_amounts_reviewed": {
+      "q2_total_company_revenue_growth_guidance_low": 0.18,
+      "q2_total_company_revenue_growth_guidance_high": 0.19,
+      "q2_azure_growth_constant_currency_guidance_low": 0.49,
+      "q2_azure_growth_constant_currency_guidance_high": 0.5,
+      "q2_microsoft_cloud_gross_margin_guidance_approximate": 0.65
+    }
+  }
+]

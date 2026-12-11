@@ -1,0 +1,5 @@
+{
+  "downloaded_at_utc": "2026-11-23T21:48:44.623394+00:00",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+  "sha256": "d825ca1143a99f4edf5f414647944f74ef63172c3073f9327dbf0ff00d85ef22"
+}

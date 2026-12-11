@@ -1,0 +1,165 @@
+{
+  "market_reference": {
+    "ticker": "MSFT",
+    "currency": "USD",
+    "regular_session_close": 476.88,
+    "price_date": "2026-12-08",
+    "source_url": "https://finance.yahoo.com/quote/MSFT/history/?d=1204",
+    "reference_type": "Frozen demonstration quote",
+    "valuation_input_boundary": "Project 1 FY2026 opening financials and September 10, 2026 WACC market inputs. The December quote and the DCF inputs have different dates."
+  },
+  "allocation_decision_as_of": "2026-11-23",
+  "holdings_comparison_as_of": "2026-12-09",
+  "valuation": {
+    "value_per_diluted_share_usd": 238.1731739755995,
+    "cash_capex_usd_millions": [
+      135000.0,
+      145000.0,
+      150000.0,
+      155000.0,
+      160000.0
+    ],
+    "finance_lease_additions_usd_millions": [
+      30000.0,
+      33000.0,
+      36000.0,
+      38000.0,
+      40000.0
+    ],
+    "forecast": [
+      {
+        "fiscal_year": 2027,
+        "revenue_growth": 0.15,
+        "gross_margin": 0.678,
+        "revenue_usd_millions": 381614.85,
+        "fcff_usd_millions": 39209.8665128709
+      },
+      {
+        "fiscal_year": 2028,
+        "revenue_growth": 0.13,
+        "gross_margin": 0.679,
+        "revenue_usd_millions": 431224.78049999994,
+        "fcff_usd_millions": 66598.86737795381
+      },
+      {
+        "fiscal_year": 2029,
+        "revenue_growth": 0.12,
+        "gross_margin": 0.681,
+        "revenue_usd_millions": 482971.75415999995,
+        "fcff_usd_millions": 99465.2328890826
+      },
+      {
+        "fiscal_year": 2030,
+        "revenue_growth": 0.11,
+        "gross_margin": 0.683,
+        "revenue_usd_millions": 536098.6471176,
+        "fcff_usd_millions": 132917.99962760342
+      },
+      {
+        "fiscal_year": 2031,
+        "revenue_growth": 0.1,
+        "gross_margin": 0.685,
+        "revenue_usd_millions": 589708.51182936,
+        "fcff_usd_millions": 165095.4620315326
+      }
+    ],
+    "checks": {
+      "Balance sheet articulation": {
+        "passed": true,
+        "detail": "maximum assets minus liabilities and equity = $0.0000m"
+      },
+      "Cash-flow tie": {
+        "passed": true,
+        "detail": "maximum calculated-versus-balance-sheet cash gap = $0.0000m"
+      },
+      "Minimum cash": {
+        "passed": true,
+        "detail": "lowest forecast cash = $32,215.2m; floor = $10,000.0m"
+      },
+      "Terminal convention": {
+        "passed": true,
+        "detail": "terminal growth 3.00%; WACC 10.20%"
+      },
+      "Diluted shares": {
+        "passed": true,
+        "detail": "FY2026 weighted-average diluted shares = 7,453.0m"
+      }
+    }
+  },
+  "market_implied_growth": {
+    "parallel_annual_growth_shift": 0.13238646630306397,
+    "growth_by_fiscal_year": {
+      "2027": 0.28238646630306397,
+      "2028": 0.26238646630306395,
+      "2029": 0.25238646630306394,
+      "2030": 0.24238646630306399,
+      "2031": 0.23238646630306398
+    },
+    "implied_value_per_share": 476.87999999999795,
+    "validation_passed": true
+  },
+  "stress": {
+    "microsoft_price_shock": -0.5005595244598232,
+    "portfolios": [
+      {
+        "return_floor": "6%",
+        "etf_weights": {
+          "VOO": 0.23386932038724462,
+          "BND": 0.2,
+          "VGT": 0.0,
+          "VB": 0.1,
+          "VO": 0.10000000000000003,
+          "VXUS": 0.3661306796127552
+        },
+        "weights_by_issuer": {
+          "Microsoft": 0.013505463003000682,
+          "Alphabet": 0.012903452967467035,
+          "NVIDIA": 0.019598296726011957,
+          "Apple": 0.01723470767159052
+        },
+        "four_company_weight": 0.06324192036807019,
+        "market_holds_impact": 0.0,
+        "microsoft_only_impact": -0.006760288138391757,
+        "four_company_impact": -0.03165634558536722,
+        "base_estimated_annual_return": 0.0782728989016218,
+        "base_estimated_annual_volatility": 0.1294011743556059,
+        "illustrative_annual_return_after_four_company_shock": 0.046616553316254576,
+        "illustrative_return_passes_standing_floor": false,
+        "illustrative_return_passes_selection_floor": false
+      },
+      {
+        "return_floor": "9%",
+        "etf_weights": {
+          "VOO": 0.5540520966809849,
+          "BND": 0.2,
+          "VGT": 0.0,
+          "VB": 0.1,
+          "VO": 0.10000000000000003,
+          "VXUS": 0.04594790331901516
+        },
+        "weights_by_issuer": {
+          "Microsoft": 0.03199534714972435,
+          "Alphabet": 0.030569145021723455,
+          "NVIDIA": 0.04642967865320411,
+          "Apple": 0.040830177747629814
+        },
+        "four_company_weight": 0.14982434857228172,
+        "market_holds_impact": 0.0,
+        "microsoft_only_impact": -0.016015575754192983,
+        "four_company_impact": -0.07499600467384412,
+        "base_estimated_annual_return": 0.09,
+        "base_estimated_annual_volatility": 0.13307737069122574,
+        "illustrative_annual_return_after_four_company_shock": 0.015003995326155872,
+        "illustrative_return_passes_standing_floor": false,
+        "illustrative_return_passes_selection_floor": false
+      }
+    ],
+    "nine_minus_six": {
+      "base_estimated_annual_return": 0.011727101098378198,
+      "four_company_weight": 0.08658242820421153,
+      "market_holds_impact": 0.0,
+      "microsoft_only_impact": -0.009255287615801227,
+      "four_company_impact": -0.0433396590884769
+    }
+  }
+}

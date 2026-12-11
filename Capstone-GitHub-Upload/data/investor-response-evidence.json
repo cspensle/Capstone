@@ -1,0 +1,38 @@
+{
+  "event": "January 2025 DeepSeek-related selloff",
+  "prior_close_date": "2025-01-24",
+  "event_close_date": "2025-01-27",
+  "price_vintage_download_date": "2026-11-23",
+  "observations": {
+    "VOO": {
+      "price_source": "market/raw/VOO.json",
+      "receipt": "market/raw/VOO_receipt.json",
+      "start_adjusted_close": 547.4736938476562,
+      "end_adjusted_close": 539.854248046875,
+      "adjusted_close_return": -0.013917464686260317
+    },
+    "VGT": {
+      "price_source": "market/raw/VGT.json",
+      "receipt": "market/raw/VGT_receipt.json",
+      "start_adjusted_close": 79.38612365722656,
+      "end_adjusted_close": 75.25020599365234,
+      "adjusted_close_return": -0.05209874815694848
+    },
+    "BND": {
+      "price_source": "market/raw/BND.json",
+      "receipt": "market/raw/BND_receipt.json",
+      "start_adjusted_close": 66.98654174804688,
+      "end_adjusted_close": 67.33989715576172,
+      "adjusted_close_return": 0.005275020899629279
+    }
+  },
+  "historical_context": {
+    "source": "https://www.nasdaq.com/articles/january-2025-review-and-outlook",
+    "finding": "Nasdaq's Market Intelligence Desk associated the selloff in AI-related equities with concerns about AI development costs, pricing power, and U.S. technology spending."
+  },
+  "risk_context": {
+    "source": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260128.htm",
+    "finding": "Some FOMC participants identified elevated valuations, market concentration and increasing debt finance as potential vulnerabilities associated with AI developments."
+  },
+  "use": "Historical illustration for the investor-response discussion. The ETF moves are observed adjusted-close returns, with no attribution of net investor flows or calibration of the capstone shocks."
+}

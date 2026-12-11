@@ -1,0 +1,5 @@
+{
+  "downloaded_at_utc": "2026-11-23T21:48:46.118775+00:00",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/VB?range=10y&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+  "sha256": "f51002f15b33c4dea20c635fa8885ff9857484a7ef5eb7889776a28124815fc1"
+}

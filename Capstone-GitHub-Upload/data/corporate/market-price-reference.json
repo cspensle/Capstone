@@ -1,0 +1,9 @@
+{
+  "ticker": "MSFT",
+  "currency": "USD",
+  "regular_session_close": 476.88,
+  "price_date": "2026-12-08",
+  "source_url": "https://finance.yahoo.com/quote/MSFT/history/?d=1204",
+  "reference_type": "Frozen demonstration quote",
+  "valuation_input_boundary": "Project 1 FY2026 opening financials and September 10, 2026 WACC market inputs. The December quote and the DCF inputs have different dates."
+}

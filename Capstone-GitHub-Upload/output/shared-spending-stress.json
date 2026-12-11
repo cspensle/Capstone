@@ -1,0 +1,74 @@
+{
+  "workflow": "Preliminary analysis using the Project 1 workbench. Same cash capex and finance-lease additions across the base, bull, and bear cases.",
+  "portfolio_exposure_source": "data/holdings/four-company-exposure.json",
+  "stress_convention": "Apply the percentage change in DCF value from the base case as a price shock to scoped common stocks. Hold all other portfolio holdings flat.",
+  "cash_capex_usd_millions": [
+    135000.0,
+    145000.0,
+    150000.0,
+    155000.0,
+    160000.0
+  ],
+  "finance_lease_additions_usd_millions": [
+    30000.0,
+    33000.0,
+    36000.0,
+    38000.0,
+    40000.0
+  ],
+  "wacc": 0.10202614040715664,
+  "terminal_growth": 0.03,
+  "cases": {
+    "base": {
+      "revenue_growth_shift": 0.0,
+      "gross_margin_shift": 0.0,
+      "value_per_diluted_share_usd": 238.1731739755995,
+      "fy2031_fcff_usd_millions": 165095.4620315326,
+      "share_price_stress_assumption": 0.0,
+      "portfolio_return_impact": {
+        "6%": {
+          "microsoft_only": 0.0,
+          "four_companies": 0.0
+        },
+        "9%": {
+          "microsoft_only": 0.0,
+          "four_companies": 0.0
+        }
+      }
+    },
+    "bull": {
+      "revenue_growth_shift": 0.02,
+      "gross_margin_shift": 0.005,
+      "value_per_diluted_share_usd": 272.11109894491466,
+      "fy2031_fcff_usd_millions": 188933.51573006134,
+      "share_price_stress_assumption": 0.14249264265501216,
+      "portfolio_return_impact": {
+        "6%": {
+          "microsoft_only": 0.0019244291135770636,
+          "four_companies": 0.009011508359824161
+        },
+        "9%": {
+          "microsoft_only": 0.004559101568028734,
+          "four_companies": 0.02134886736213012
+        }
+      }
+    },
+    "bear": {
+      "revenue_growth_shift": -0.02,
+      "gross_margin_shift": -0.005,
+      "value_per_diluted_share_usd": 206.61421415402828,
+      "fy2031_fcff_usd_millions": 143015.80084957575,
+      "share_price_stress_assumption": -0.13250425853922743,
+      "portfolio_return_impact": {
+        "6%": {
+          "microsoft_only": -0.001789531361441573,
+          "four_companies": -0.008379823766968006
+        },
+        "9%": {
+          "microsoft_only": -0.004239519750779409,
+          "four_companies": -0.019852364218692947
+        }
+      }
+    }
+  }
+}

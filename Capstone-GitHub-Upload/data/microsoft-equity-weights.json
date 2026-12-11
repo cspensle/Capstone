@@ -1,0 +1,32 @@
+{
+  "holdings_reference_date": "2026-09-30",
+  "issuer": "Microsoft Corporation",
+  "security": "MSFT common stock",
+  "funds": {
+    "VOO": {
+      "weight": 0.058,
+      "basis": "Vanguard fact sheet, September 30, 2026, rounded to one decimal place in percent.",
+      "source": "https://fund-docs.vanguard.com/FA0968_MX.pdf?product-type=ETF#page=2"
+    },
+    "VB": {
+      "weight": 0.0,
+      "basis": "Microsoft common stock was absent from the September 30, 2026 schedule of investments.",
+      "source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000662/vg_mornsmallcapindex.htm"
+    },
+    "VO": {
+      "weight": 0.0,
+      "basis": "Microsoft common stock was absent from the September 30, 2026 schedule of investments.",
+      "source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000658/vg_mornmidcapindex.htm"
+    },
+    "VXUS": {
+      "weight": 0.0,
+      "basis": "Assumed zero based on the fund's ex-U.S. equity mandate. Full holdings snapshot verification is pending.",
+      "source": "https://advisors.vanguard.com/investments/products/vxus/vanguard-total-international-stock-etf?compositionTabBox=1"
+    },
+    "BND": {
+      "weight": 0.0,
+      "basis": "Assumed zero for common stock based on the fund's bond mandate. Microsoft debt and any credit spillover are outside this stress.",
+      "source": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000385/0000794105-26-000385-index.htm"
+    }
+  }
+}

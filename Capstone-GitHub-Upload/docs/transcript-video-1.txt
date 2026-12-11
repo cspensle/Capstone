@@ -1,0 +1,28 @@
+Capstone Video 1
+Transcript generated from the recording using on-device speech recognition.
+
+[00:00] Hi, my name is Colin Spensley and this is video number one for my capstone project I used OpenAI Codex to help build this app and document the analysis and Purdue GenAI studio review Microsoft disclosure disclosures as I will talk about And the analysis and final decisions are mine in this project is for an educational This is only and not investment advice so for my Project
+
+[00:25] I wanted to investigate was does raising my ETF portfolio return target from 6% to 9% increase my exposure to the big tech giant specifically Microsoft and then extending it to Google NVIDIA an apple and I'm asking myself. What could that exposure cost if AI spending delivers less than the investors actually expect so my goal is to understand the risk within a foal like this, which is.
+
+[00:50] Be very like a retirement type of model So as we can see, this is the portfolio with the minimum risk allocation that we created from project two This is all of my mandates and if we move We can talk about two different things so Incorporated project one which is Microsoft in DCF analysis and then product
+
+[01:15] Who isn't the one that applied the Portfolio Studio altogether and I basically just combined them so code Kodex help me connect evaluation to the ETF holdings so I can measure the portfolio impact itself so now this is the ARS time as you can see Microsoft close price and then the DCF value, which is the one we calculated from project one which has a declining growth rate over the five years as the bearish out
+
+[01:40] Look on AI a hole now we can see what happens when that 9% target now changes as you can see the exposure increases drastically and the impact. It is genuinely a lot when it comes to returns and we can see that down here on the midday checks we have estimated returns here and the return under the four company stress so as you can see, these are not.
+
+[02:05] Returns we won't have if something like this happens obviously it is still positive You can't really complain in there now for my generative AI Peace is this feature right here if you click on the DCF value you're able to Actually, do a news or earnings link and have generate a AI read it and give you Recommendation and calculate in the background what the new DCF would be based on
+
+[02:30] Examples we're gonna do this right here And click on Purdue GenAI Studio we then can copy and paste the And then type in the model that we are Using Turvy this disclosure, click review disclosure And it will now read it and then give a recommendation based off what it is reading
+
+[02:55] Me the Humana is going to say whether or not I wanna include it now here is what it sees so the revenue growth is 18% so that exceeds my forecast at 15 right so it's proposing to use that indefinitely for the entire years instead of that 15% that I had guessed MITCF now it gives you a new price with the proposed change and I can approve
+
+[03:20] And rerun that TCF and actually use it I'm not going to hear I have it all in my Validation in AI use within the submission itself So the prove Run then with change is DCF value and it would change Effects on what it would do to the portal
+
+[03:45] No, I didn't challenge the response so the AI correctly found the report reported quarterly growth within the disclosure itself, but I questioned the fact on why it just took that 80% and then ran with it for 4/4 obviously that's not realistic things are gonna change and that's what I basically question so I concluded that the disclosure provided insufficient evidence
+
+[04:10] Adopt that temper 18% my forecast that's why I didn't approve it there I kept the run as a scenario for exploring sensitivity. This shows why Now that I checked So the approval value was independently reproduced from saved inputs, and the automated check Fabricated quotes approve evaluation, changes and missing ETF holding the apps
+
+[04:35] So saves prompt response, rationale, and result in calculation so the run can be examined now what I learned from all this AI can definitely help financial advice and build the workflow, but it's not something to slowly rely on. It definitely can give you point you into the right direction, but you still have to use your qualitative reasoning on top of that AI quantitative reasoning so I would use the app for scenario explanation with human review.
+
+[05:00] Final decision, but I necessarily would not take it and run with it No

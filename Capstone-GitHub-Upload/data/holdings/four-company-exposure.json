@@ -1,0 +1,229 @@
+{
+  "comparison_as_of": "2026-12-09",
+  "allocation_decision_as_of": "2026-11-23",
+  "scope": "Direct common-stock positions reported by each fund series. Weight is a fraction of net assets. Alphabet combines its Class A and Class C shares.",
+  "funds": {
+    "VOO": {
+      "snapshot_date": "2026-09-30",
+      "series_name": "VANGUARD 500 INDEX FUND",
+      "fund_net_assets_usd": "1729778525533.30",
+      "full_schedule_positions_checked": 518,
+      "matched_common_stock_positions": [
+        {
+          "ticker": "GOOG",
+          "cusip": "02079K107",
+          "name": "Alphabet Inc",
+          "value_usd": "42379402566.96000000",
+          "net_asset_weight": 0.024499900965
+        },
+        {
+          "ticker": "GOOGL",
+          "cusip": "02079K305",
+          "name": "Alphabet Inc",
+          "value_usd": "53059006418.88000000",
+          "net_asset_weight": 0.03067387277369
+        },
+        {
+          "ticker": "AAPL",
+          "cusip": "037833100",
+          "name": "Apple Inc",
+          "value_usd": "127473869487.46000000",
+          "net_asset_weight": 0.07369375189124
+        },
+        {
+          "ticker": "MSFT",
+          "cusip": "594918104",
+          "name": "Microsoft Corp",
+          "value_usd": "99891083795.40000000",
+          "net_asset_weight": 0.05774790374658
+        },
+        {
+          "ticker": "NVDA",
+          "cusip": "67066G104",
+          "name": "NVIDIA Corp",
+          "value_usd": "144955793079.46000000",
+          "net_asset_weight": 0.08380020386411
+        }
+      ],
+      "weights_by_security": {
+        "MSFT": 0.05774790374658,
+        "GOOGL": 0.03067387277369,
+        "GOOG": 0.024499900965,
+        "NVDA": 0.08380020386411,
+        "AAPL": 0.07369375189124
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.05774790374658,
+        "Alphabet": 0.05517377373869,
+        "NVIDIA": 0.08380020386411,
+        "Apple": 0.07369375189124
+      },
+      "four_company_weight": 0.27041563324062
+    },
+    "VB": {
+      "snapshot_date": "2026-09-30",
+      "series_name": "VANGUARD MORNINGSTAR SMALL-CAP INDEX FUND",
+      "fund_net_assets_usd": "175800786437.65",
+      "full_schedule_positions_checked": 1307,
+      "matched_common_stock_positions": [],
+      "weights_by_security": {
+        "MSFT": 0.0,
+        "GOOGL": 0.0,
+        "GOOG": 0.0,
+        "NVDA": 0.0,
+        "AAPL": 0.0
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.0,
+        "Alphabet": 0.0,
+        "NVIDIA": 0.0,
+        "Apple": 0.0
+      },
+      "four_company_weight": 0.0
+    },
+    "VO": {
+      "snapshot_date": "2026-09-30",
+      "series_name": "VANGUARD MORNINGSTAR MID-CAP INDEX FUND",
+      "fund_net_assets_usd": "216467254186.57",
+      "full_schedule_positions_checked": 280,
+      "matched_common_stock_positions": [],
+      "weights_by_security": {
+        "MSFT": 0.0,
+        "GOOGL": 0.0,
+        "GOOG": 0.0,
+        "NVDA": 0.0,
+        "AAPL": 0.0
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.0,
+        "Alphabet": 0.0,
+        "NVIDIA": 0.0,
+        "Apple": 0.0
+      },
+      "four_company_weight": 0.0
+    },
+    "BND": {
+      "snapshot_date": "2026-09-30",
+      "series_name": "VANGUARD TOTAL BOND MARKET INDEX FUND",
+      "fund_net_assets_usd": "388221721795.48",
+      "full_schedule_positions_checked": 16291,
+      "matched_common_stock_positions": [],
+      "weights_by_security": {
+        "MSFT": 0.0,
+        "GOOGL": 0.0,
+        "GOOG": 0.0,
+        "NVDA": 0.0,
+        "AAPL": 0.0
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.0,
+        "Alphabet": 0.0,
+        "NVIDIA": 0.0,
+        "Apple": 0.0
+      },
+      "four_company_weight": 0.0
+    },
+    "VGT": {
+      "snapshot_date": "2026-08-31",
+      "series_name": "VANGUARD INFORMATION TECHNOLOGY INDEX FUND",
+      "fund_net_assets_usd": "170655800016.44",
+      "full_schedule_positions_checked": 323,
+      "matched_common_stock_positions": [
+        {
+          "ticker": "AAPL",
+          "cusip": "037833100",
+          "name": "Apple Inc",
+          "value_usd": "27010755607.65000000",
+          "net_asset_weight": 0.1582762238672
+        },
+        {
+          "ticker": "MSFT",
+          "cusip": "594918104",
+          "name": "Microsoft Corp",
+          "value_usd": "19323149908.86000000",
+          "net_asset_weight": 0.1132287909757
+        },
+        {
+          "ticker": "NVDA",
+          "cusip": "67066G104",
+          "name": "NVIDIA Corp",
+          "value_usd": "30331023764.58000000",
+          "net_asset_weight": 0.1777321588932
+        }
+      ],
+      "weights_by_security": {
+        "MSFT": 0.1132287909757,
+        "GOOGL": 0.0,
+        "GOOG": 0.0,
+        "NVDA": 0.1777321588932,
+        "AAPL": 0.1582762238672
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.1132287909757,
+        "Alphabet": 0.0,
+        "NVIDIA": 0.1777321588932,
+        "Apple": 0.1582762238672
+      },
+      "four_company_weight": 0.4492371737361
+    },
+    "VXUS": {
+      "snapshot_date": "2026-07-31",
+      "series_name": "VANGUARD TOTAL INTERNATIONAL STOCK INDEX FUND",
+      "fund_net_assets_usd": "645863445397.66",
+      "full_schedule_positions_checked": 8868,
+      "matched_common_stock_positions": [],
+      "weights_by_security": {
+        "MSFT": 0.0,
+        "GOOGL": 0.0,
+        "GOOG": 0.0,
+        "NVDA": 0.0,
+        "AAPL": 0.0
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.0,
+        "Alphabet": 0.0,
+        "NVIDIA": 0.0,
+        "Apple": 0.0
+      },
+      "four_company_weight": 0.0
+    }
+  },
+  "portfolio_exposures": {
+    "6%": {
+      "source": "project-2-floor-06.json",
+      "etf_weights": {
+        "VOO": 0.23386932038724462,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.10000000000000003,
+        "VXUS": 0.3661306796127552
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.013505463003000682,
+        "Alphabet": 0.012903452967467035,
+        "NVIDIA": 0.019598296726011957,
+        "Apple": 0.01723470767159052
+      },
+      "four_company_weight": 0.06324192036807019
+    },
+    "9%": {
+      "source": "project-2-floor-09.json",
+      "etf_weights": {
+        "VOO": 0.5540520966809849,
+        "BND": 0.2,
+        "VGT": 0.0,
+        "VB": 0.1,
+        "VO": 0.10000000000000003,
+        "VXUS": 0.04594790331901516
+      },
+      "weights_by_issuer": {
+        "Microsoft": 0.03199534714972435,
+        "Alphabet": 0.030569145021723455,
+        "NVIDIA": 0.04642967865320411,
+        "Apple": 0.040830177747629814
+      },
+      "four_company_weight": 0.14982434857228172
+    }
+  }
+}
